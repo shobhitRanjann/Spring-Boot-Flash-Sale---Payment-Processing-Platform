@@ -1,0 +1,5 @@
+com/flashsale/common/event/PaymentRequestedEvent$PaymentRequestedEventBuilder.class
+com/flashsale/common/dto/InventoryRequest.class
+com/flashsale/common/event/PaymentResultEvent$PaymentResultEventBuilder.class
+com/flashsale/common/event/PaymentResultEvent.class
+com/flashsale/common/event/PaymentRequestedEvent.class

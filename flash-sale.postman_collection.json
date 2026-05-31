@@ -1,0 +1,101 @@
+{
+  "info": {
+    "name": "Flash Sale Platform",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Product Service",
+      "item": [
+        {
+          "name": "Create Product",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "url": {"raw": "http://localhost:8081/api/products", "host": ["localhost"], "port": "8081", "path": ["api", "products"]},
+            "body": {"mode": "raw", "raw": "{\n  \"name\": \"iPhone 17\",\n  \"price\": 100000,\n  \"stock\": 10,\n  \"saleStartTime\": \"2026-01-01T00:00:00\",\n  \"saleEndTime\": \"2099-12-31T23:59:59\"\n}"}
+          }
+        },
+        {
+          "name": "Get Product",
+          "request": {
+            "method": "GET",
+            "url": {"raw": "http://localhost:8081/api/products/1", "host": ["localhost"], "port": "8081", "path": ["api", "products", "1"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Order Service",
+      "item": [
+        {
+          "name": "Create Order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {"key": "Content-Type", "value": "application/json"},
+              {"key": "Idempotency-Key", "value": "ORDER-KEY-001"}
+            ],
+            "url": {"raw": "http://localhost:8082/api/orders", "host": ["localhost"], "port": "8082", "path": ["api", "orders"]},
+            "body": {"mode": "raw", "raw": "{\n  \"userId\": 101,\n  \"productId\": 1,\n  \"quantity\": 1\n}"}
+          }
+        },
+        {
+          "name": "Get Order",
+          "request": {
+            "method": "GET",
+            "url": {"raw": "http://localhost:8082/api/orders/ORD-1", "host": ["localhost"], "port": "8082", "path": ["api", "orders", "ORD-1"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Payment Service",
+      "item": [
+        {
+          "name": "Initiate Payment (Random)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {"key": "Content-Type", "value": "application/json"},
+              {"key": "Idempotency-Key", "value": "PAY-KEY-001"}
+            ],
+            "url": {"raw": "http://localhost:8083/api/payments", "host": ["localhost"], "port": "8083", "path": ["api", "payments"]},
+            "body": {"mode": "raw", "raw": "{\n  \"orderId\": \"ORD-1\",\n  \"amount\": 100000,\n  \"paymentMethod\": \"UPI\"\n}"}
+          }
+        },
+        {
+          "name": "Initiate Payment (Force SUCCESS)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {"key": "Content-Type", "value": "application/json"},
+              {"key": "Idempotency-Key", "value": "PAY-KEY-002"}
+            ],
+            "url": {"raw": "http://localhost:8083/api/payments", "host": ["localhost"], "port": "8083", "path": ["api", "payments"]},
+            "body": {"mode": "raw", "raw": "{\n  \"orderId\": \"ORD-1\",\n  \"amount\": 100000,\n  \"paymentMethod\": \"UPI\",\n  \"forceStatus\": \"SUCCESS\"\n}"}
+          }
+        },
+        {
+          "name": "Initiate Payment (Force FAILED)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {"key": "Content-Type", "value": "application/json"},
+              {"key": "Idempotency-Key", "value": "PAY-KEY-003"}
+            ],
+            "url": {"raw": "http://localhost:8083/api/payments", "host": ["localhost"], "port": "8083", "path": ["api", "payments"]},
+            "body": {"mode": "raw", "raw": "{\n  \"orderId\": \"ORD-1\",\n  \"amount\": 100000,\n  \"paymentMethod\": \"UPI\",\n  \"forceStatus\": \"FAILED\"\n}"}
+          }
+        },
+        {
+          "name": "Get Payment",
+          "request": {
+            "method": "GET",
+            "url": {"raw": "http://localhost:8083/api/payments/PAY-1", "host": ["localhost"], "port": "8083", "path": ["api", "payments", "PAY-1"]}
+          }
+        }
+      ]
+    }
+  ]
+}

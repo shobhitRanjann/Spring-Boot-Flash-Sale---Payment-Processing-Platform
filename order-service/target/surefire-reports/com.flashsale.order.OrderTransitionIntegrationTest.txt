@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.flashsale.order.OrderTransitionIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.726 s -- in com.flashsale.order.OrderTransitionIntegrationTest

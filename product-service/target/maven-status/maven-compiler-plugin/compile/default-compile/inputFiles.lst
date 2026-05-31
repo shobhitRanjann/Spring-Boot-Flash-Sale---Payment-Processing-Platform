@@ -1,0 +1,13 @@
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/ProductServiceApplication.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/config/SwaggerConfig.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/controller/ProductController.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/dto/CreateProductRequest.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/dto/ProductResponse.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/entity/Product.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/exception/GlobalExceptionHandler.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/exception/InsufficientInventoryException.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/exception/ProductNotFoundException.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/exception/SaleNotActiveException.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/lock/DistributedLockService.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/repository/ProductRepository.java
+/Users/shobhit/Downloads/fulfilled/product-service/src/main/java/com/flashsale/product/service/ProductService.java
